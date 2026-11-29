@@ -7,7 +7,7 @@
 
 # GTA VI
 Los Santos Online (GTA VI) · Práctica de PHP
-**Repositorio GitHub:** (https://github.com/ainhkiddo/GTA-6.git)
+**Repositorio GitHub:** (https://github.com/ainhkiddo/GTA-6)
 
 # Entregable
 ## Resumen de la práctica 
